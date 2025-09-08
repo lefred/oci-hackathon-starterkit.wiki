@@ -21,3 +21,8 @@ You can then connect to the compute instance using the key, the **opc** user and
 You are now connected to the compute instance.
 
 You can also check this video:
+
+
+https://github.com/user-attachments/assets/75f96eed-cb99-4b56-b27d-7cdb51bb4c53
+
+
