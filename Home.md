@@ -1,4 +1,4 @@
-#How to use the oci-hackathon-starterkit wiki?
+# How to use the oci-hackathon-starterkit wiki?
 
 1. Create your OCI account
 2. Deploy the starterkit to OCI
