@@ -8,7 +8,7 @@ It contains a compute instance (by default always free) that can be used as an A
 
 You can create an application using your favorite language and store your data using the classic MySQL Protocol (SQL), the X Protocol (NoSQL), or even the MySQL REST Service.
 
-# How to use the oci-hackathon-starterkit wiki?
+# How to use the oci-hackathon-starterkit?
 
 1. [Create your OCI Account](https://github.com/lefred/oci-hackathon-starterkit/wiki/1.-Create-your-OCI-Account)
 2. [Deploy the starterkit on OCI](https://github.com/lefred/oci-hackathon-starterkit/wiki/2.-Deploy-the-starterkit-on-OCI)
