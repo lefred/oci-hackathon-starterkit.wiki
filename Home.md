@@ -15,4 +15,5 @@ You can create an application using your favorite language and store your data u
 3. [Connect to the compute instance](https://github.com/lefred/oci-hackathon-starterkit/wiki/3.-Connect-to-the-compute-instance)
 4. [Which application languages are available?](https://github.com/lefred/oci-hackathon-starterkit/wiki/4.-Which-application-languages-are-available%3F)
 5. [Connect to MySQL HeatWave](https://github.com/lefred/oci-hackathon-starterkit/wiki/5.-Connect-to-MySQL-HeatWave)
+6. [Use OCI GenAI](https://github.com/lefred/oci-hackathon-starterkit/wiki/6.-Use-OCI-GenAI)
 
