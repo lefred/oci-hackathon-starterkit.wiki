@@ -17,4 +17,5 @@ You can create an application using your favorite language and store your data u
 5. [Connect to MySQL HeatWave](https://github.com/lefred/oci-hackathon-starterkit/wiki/5.-Connect-to-MySQL-HeatWave)
 6. [Use OCI GenAI](https://github.com/lefred/oci-hackathon-starterkit/wiki/6.-Use-OCI-GenAI)
 7. [Use HeatWave GenAI](https://github.com/lefred/oci-hackathon-starterkit/wiki/7.-Use-HeatWave-GenAI)
+8. [Use MySQL REST Service (MRS)](https://github.com/lefred/oci-hackathon-starterkit/wiki/8.-Use-MySQL-REST-Service)
 
